@@ -1,0 +1,30 @@
+//water bill calculator
+#include<stdio.h>
+int main()
+{
+
+ //prompt user to enter the number of units
+ int units;
+ float bill;
+ printf("Enter units of water consumed:");
+ scanf("%d",&units);
+ // if-else if-else statements
+ /*0-30=20 KES per unit
+ 31-60=25 KES per unit
+ ABOVE 60=30 KES per unit
+ */
+ if(units>=0 && units<=30){
+    bill=20*units;
+ }
+ else if (units>=31 && units <=60){
+    bill=25*units;
+ }
+else  {
+    bill=30*units;
+}
+
+ //Display the total bill in printf("Total water bill:%d",bill);
+ printf("Total water bill :%.2f KES",bill);
+
+ return 0;
+}
